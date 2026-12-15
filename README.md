@@ -6,10 +6,6 @@
 
 <img src="https://skillicons.dev/icons?i=java,spring,postgres,docker,kafka,angular,react,git&perline=8" />
 
-### `activity`
-
-<img src="profile-3d-contrib/profile-night-rainbow.svg" alt="3D contributions" width="100%">
-
 ### `featured`
 
 <table>
@@ -22,3 +18,7 @@
 <td width="50%"><img src="assets/card-ecommerce.svg" alt="Proyecto-Arqui-ecommerce"></td>
 </tr>
 </table>
+
+### `activity`
+
+<img src="profile-3d-contrib/profile-customize.svg" alt="3D contributions" width="100%">

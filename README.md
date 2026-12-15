@@ -21,4 +21,4 @@
 
 ### `activity`
 
-<img src="profile-3d-contrib/profile-customize.svg" alt="3D contributions" width="100%">
+<img src="profile-3d-contrib/profile-night-green.svg" alt="3D contributions" width="100%">

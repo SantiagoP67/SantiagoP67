@@ -12,19 +12,13 @@
 
 ### `featured`
 
-**[JobCol](https://github.com/SantiagoP67/JobCOl)**
-Plataforma que conecta trabajadores informales con empleadores en Colombia. Proyecto de grado grupal con arquitectura SOA.
-`Java 21` `Spring Boot` `React` `PostgreSQL` `Keycloak` `Kafka` `Docker`
-
-**[ProyectoWebVeterinaria](https://github.com/SantiagoP67/ProyectoWebVeterinaria)**
-Aplicación web para la clínica veterinaria BeagleGiggle.
-`Java`
-
-**[PaginaRenacer](https://github.com/SantiagoP67/PaginaRenacer)**
-Aplicación web para Renacer.
-`HTML` `Java` `Maven` `Docker`
-
-**Proyecto-Arqui-ecommerce**
-E-commerce con microservicios: usuarios, pagos, reseñas y proveedores externos con comunicación asíncrona.
-`Spring Cloud` `Eureka` `API Gateway` `Kafka` `Keycloak` `Docker Compose`
-
+<table>
+<tr>
+<td width="50%"><a href="https://github.com/SantiagoP67/JobCOl"><img src="assets/card-jobcol.svg" alt="JobCol"></a></td>
+<td width="50%"><a href="https://github.com/SantiagoP67/ProyectoWebVeterinaria"><img src="assets/card-veterinaria.svg" alt="ProyectoWebVeterinaria"></a></td>
+</tr>
+<tr>
+<td width="50%"><a href="https://github.com/SantiagoP67/PaginaRenacer"><img src="assets/card-renacer.svg" alt="PaginaRenacer"></a></td>
+<td width="50%"><img src="assets/card-ecommerce.svg" alt="Proyecto-Arqui-ecommerce"></td>
+</tr>
+</table>

@@ -5,3 +5,7 @@
 ### `stack`
 
 <img src="https://skillicons.dev/icons?i=java,spring,postgres,docker,kafka,angular,react,git&perline=8" />
+
+### `activity`
+
+<img src="profile-3d-contrib/profile-night-rainbow.svg" alt="3D contributions" width="100%">

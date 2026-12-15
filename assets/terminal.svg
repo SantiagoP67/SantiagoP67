@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="360" viewBox="0 0 900 360">
+  <rect width="900" height="360" rx="10" fill="#0d1117" stroke="#30363d"/>
+  <rect width="900" height="40" rx="10" fill="#161b22"/>
+  <rect y="30" width="900" height="10" fill="#161b22"/>
+  <circle cx="26" cy="20" r="6" fill="#484f58"/>
+  <circle cx="48" cy="20" r="6" fill="#484f58"/>
+  <circle cx="70" cy="20" r="6" fill="#484f58"/>
+  <g font-family="ui-monospace, Menlo, Consolas, monospace" font-size="15">
+    <text x="450" y="25" text-anchor="middle" fill="#8b949e" font-size="13">zsh — 100×28</text>
+    <text x="30" y="78" fill="#c9d1d9"><tspan fill="#00d1b2">$</tspan> cat profile.json</text>
+    <text x="30" y="108" fill="#8b949e">{</text>
+    <text x="50" y="132" fill="#8b949e">"name":      <tspan fill="#00d1b2">"Santiago Pinto Galeano"</tspan>,</text>
+    <text x="50" y="156" fill="#8b949e">"role":      <tspan fill="#00d1b2">"Backend / Cloud / Fullstack"</tspan>,</text>
+    <text x="50" y="180" fill="#8b949e">"education": <tspan fill="#00d1b2">"Systems Engineering — Javeriana"</tspan>,</text>
+    <text x="50" y="204" fill="#8b949e">"location":  <tspan fill="#00d1b2">"Bogotá, CO"</tspan>,</text>
+    <text x="50" y="228" fill="#8b949e">"backend":   [<tspan fill="#00d1b2">"Java", "Spring Boot", "PostgreSQL", "Kafka"</tspan>],</text>
+    <text x="50" y="252" fill="#8b949e">"devops":    [<tspan fill="#00d1b2">"Docker", "Keycloak", "Flyway"</tspan>],</text>
+    <text x="50" y="276" fill="#8b949e">"frontend":  [<tspan fill="#00d1b2">"Angular", "React"</tspan>]</text>
+    <text x="30" y="306" fill="#8b949e">}</text>
+    <text x="30" y="338" fill="#00d1b2">$</text>
+  </g>
+</svg>

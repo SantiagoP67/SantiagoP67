@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="260" viewBox="0 0 900 260">
+  <rect width="900" height="260" rx="10" fill="#0d1117"/>
+  <g stroke="#30363d" stroke-width="1" fill="none">
+    <line x1="640" y1="60" x2="720" y2="120"/>
+    <line x1="720" y1="120" x2="800" y2="80"/>
+    <line x1="720" y1="120" x2="780" y2="200"/>
+    <line x1="640" y1="60" x2="600" y2="170"/>
+    <line x1="600" y1="170" x2="780" y2="200"/>
+    <rect x="632" y="52" width="16" height="16" rx="3"/>
+    <rect x="792" y="72" width="16" height="16" rx="3"/>
+    <rect x="772" y="192" width="16" height="16" rx="3"/>
+    <rect x="592" y="162" width="16" height="16" rx="3"/>
+    <rect x="710" y="110" width="20" height="20" rx="4" stroke="#00d1b2"/>
+  </g>
+  <g fill="#00d1b2">
+    <circle cx="680" cy="90" r="3"/>
+    <circle cx="760" cy="160" r="3"/>
+    <circle cx="690" cy="185" r="3"/>
+  </g>
+  <g font-family="ui-monospace, Menlo, Consolas, monospace">
+    <text x="50" y="55" font-size="14" fill="#8b949e">~/tu-usuario <tspan fill="#00d1b2">main</tspan></text>
+    <rect x="50" y="68" width="30" height="3" fill="#00d1b2"/>
+    <text x="50" y="125" font-size="38" font-weight="700" fill="#ffffff" font-family="Helvetica, Arial, sans-serif">Santiago Pinto Galeano</text>
+    <text x="50" y="160" font-size="16" fill="#c9d1d9">Backend Developer <tspan fill="#00d1b2">/</tspan> Cloud <tspan fill="#00d1b2">/</tspan> Fullstack</text>
+    <text x="50" y="205" font-size="14" fill="#8b949e"><tspan fill="#00d1b2">$</tspan> building reliable backend systems</text>
+  </g>
+</svg>

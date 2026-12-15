@@ -10,18 +10,31 @@
     <rect x="792" y="72" width="16" height="16" rx="3"/>
     <rect x="772" y="192" width="16" height="16" rx="3"/>
     <rect x="592" y="162" width="16" height="16" rx="3"/>
-    <rect x="710" y="110" width="20" height="20" rx="4" stroke="#00d1b2"/>
+    <rect x="710" y="110" width="20" height="20" rx="4" stroke="#00d1b2">
+      <animate attributeName="stroke-opacity" values="1;0.2;1" dur="2.5s" repeatCount="indefinite"/>
+    </rect>
   </g>
   <g fill="#00d1b2">
-    <circle cx="680" cy="90" r="3"/>
-    <circle cx="760" cy="160" r="3"/>
-    <circle cx="690" cy="185" r="3"/>
+    <circle r="3"><animateMotion dur="3s" repeatCount="indefinite" path="M640,60 L720,120"/></circle>
+    <circle r="3"><animateMotion dur="3.5s" begin="0.8s" repeatCount="indefinite" path="M720,120 L800,80"/></circle>
+    <circle r="3"><animateMotion dur="4s" begin="1.5s" repeatCount="indefinite" path="M720,120 L780,200"/></circle>
+    <circle r="3"><animateMotion dur="4.5s" begin="0.3s" repeatCount="indefinite" path="M600,170 L780,200"/></circle>
+    <circle r="3"><animateMotion dur="3.8s" begin="2s" repeatCount="indefinite" path="M640,60 L600,170"/></circle>
   </g>
   <g font-family="ui-monospace, Menlo, Consolas, monospace">
-    <text x="50" y="55" font-size="14" fill="#8b949e">~/tu-usuario <tspan fill="#00d1b2">main</tspan></text>
+    <text x="50" y="55" font-size="14" fill="#8b949e">~/SantiagoP67 <tspan fill="#00d1b2">main</tspan></text>
     <rect x="50" y="68" width="30" height="3" fill="#00d1b2"/>
-    <text x="50" y="125" font-size="38" font-weight="700" fill="#ffffff" font-family="Helvetica, Arial, sans-serif">Santiago Pinto Galeano</text>
-    <text x="50" y="160" font-size="16" fill="#c9d1d9">Backend Developer <tspan fill="#00d1b2">/</tspan> Cloud <tspan fill="#00d1b2">/</tspan> Fullstack</text>
+    <text x="50" y="125" font-size="38" font-weight="700" fill="#ffffff" font-family="Helvetica, Arial, sans-serif" opacity="0">
+      Santiago Pinto Galeano
+      <animate attributeName="opacity" from="0" to="1" dur="1s" fill="freeze"/>
+    </text>
+    <text x="50" y="160" font-size="16" fill="#c9d1d9" opacity="0">
+      Backend Developer <tspan fill="#00d1b2">/</tspan> Cloud <tspan fill="#00d1b2">/</tspan> Fullstack
+      <animate attributeName="opacity" from="0" to="1" dur="1s" begin="0.5s" fill="freeze"/>
+    </text>
     <text x="50" y="205" font-size="14" fill="#8b949e"><tspan fill="#00d1b2">$</tspan> building reliable backend systems</text>
+    <rect x="346" y="192" width="8" height="16" fill="#00d1b2">
+      <animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.5;0.5;1" dur="1s" repeatCount="indefinite"/>
+    </rect>
   </g>
 </svg>

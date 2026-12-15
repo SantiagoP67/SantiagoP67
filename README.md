@@ -1,6 +1,6 @@
 <img src="assets/header.svg" alt="Santiago Pinto Galeano" width="100%">
 
-<img src="assets/terminal.svg" alt="profile.json" width="100%">
+<img src="assets/terminal-v2.svg" alt="profile.json" width="100%">
 
 ### `stack`
 
